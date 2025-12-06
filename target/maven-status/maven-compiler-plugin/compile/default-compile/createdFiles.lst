@@ -1,0 +1,9 @@
+com/jade/servlet/UserServlet.class
+com/jade/servlet/LessonServlet.class
+com/jade/servlet/AllLessonsServlet.class
+com/jade/model/User.class
+com/jade/db/DatabaseConnection.class
+com/jade/dao/UserDAO.class
+com/jade/filter/CorsFilter.class
+com/jade/dao/LessonDAO.class
+com/jade/model/Lesson.class

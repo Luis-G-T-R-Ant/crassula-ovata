@@ -1,0 +1,9 @@
+/home/ventura/projeto-final-conexão-sicoob/jade-backend/src/main/java/com/jade/servlet/LessonServlet.java
+/home/ventura/projeto-final-conexão-sicoob/jade-backend/src/main/java/com/jade/db/DatabaseConnection.java
+/home/ventura/projeto-final-conexão-sicoob/jade-backend/src/main/java/com/jade/model/Lesson.java
+/home/ventura/projeto-final-conexão-sicoob/jade-backend/src/main/java/com/jade/filter/CorsFilter.java
+/home/ventura/projeto-final-conexão-sicoob/jade-backend/src/main/java/com/jade/dao/UserDAO.java
+/home/ventura/projeto-final-conexão-sicoob/jade-backend/src/main/java/com/jade/dao/LessonDAO.java
+/home/ventura/projeto-final-conexão-sicoob/jade-backend/src/main/java/com/jade/model/User.java
+/home/ventura/projeto-final-conexão-sicoob/jade-backend/src/main/java/com/jade/servlet/AllLessonsServlet.java
+/home/ventura/projeto-final-conexão-sicoob/jade-backend/src/main/java/com/jade/servlet/UserServlet.java
